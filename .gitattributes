@@ -1,0 +1,4 @@
+# Keep line endings identical on every platform, so the skill text is the same
+# byte for byte whether it was cloned on Windows, macOS or Linux.
+* text=auto eol=lf
+*.zip binary

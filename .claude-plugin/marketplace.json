@@ -1,0 +1,24 @@
+{
+  "name": "mstrpxl-personal-shopper",
+  "description": "Personal Shopper: a Claude skill for evidence-based purchase research.",
+  "owner": {
+    "name": "Ali AlQahtani",
+    "url": "https://github.com/MstrPxl"
+  },
+  "plugins": [
+    {
+      "name": "personal-shopper",
+      "source": "./",
+      "description": "Investigates a purchase: candidate products and stores, A/B/C store grades, total landed cost, and review synthesis that ends in one definite recommendation. No affiliate links.",
+      "author": {
+        "name": "Ali AlQahtani",
+        "url": "https://github.com/MstrPxl"
+      },
+      "homepage": "https://github.com/MstrPxl/personal-shopper",
+      "repository": "https://github.com/MstrPxl/personal-shopper",
+      "license": "MIT",
+      "keywords": ["shopping", "product-research", "price-comparison", "reviews"],
+      "category": "productivity"
+    }
+  ]
+}
